@@ -1,0 +1,15 @@
+{
+  "api": {
+    "base_url": "http://localhost:4000",
+    "dest_url": "http://localhost:3000",
+    "timeout": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  },
+  "app": {
+    "debug": false,
+    "version": "1.0.0"
+  }
+}
